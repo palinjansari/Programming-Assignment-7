@@ -12,4 +12,5 @@ It is discussed in chapter 7.
 27) Yes, its the same
 28) It sets it to 0
 29) It isn't the same pattern
-30) 
+31) When you use the step command it's blank
+32) Change the variable so that you don't have to change the array
