@@ -8,3 +8,8 @@ This project is part of the material of the book
    David J. Barnes and Michael Kölling
 
 It is discussed in chapter 7.
+
+27) Yes, its the same
+28) It sets it to 0
+29) It isn't the same pattern
+30) 
